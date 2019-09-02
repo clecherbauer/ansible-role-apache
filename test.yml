@@ -1,0 +1,12 @@
+---
+- hosts: local
+
+  vars:
+    apache_vhosts:
+      # Additional properties:
+      # 'serveradmin, serveralias, allow_override, options, extra_parameters'.
+      - servername: "mydomain.com"
+        documentroot: "/var/www/vhosts/mydomain.com"
+
+  roles:
+    - apache

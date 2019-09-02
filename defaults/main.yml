@@ -1,0 +1,31 @@
+---
+# package to install
+apache_packages:
+  - apache2
+  - apache2-utils
+
+## non-ssl port
+apache_listen_port: 80
+
+# modules to enable
+apache_modules:
+  - actions
+  - alias
+  - headers
+  - rewrite
+  - ssl
+
+# apache default vhost filename
+apache_default_vhost_filename: 000-default.conf
+
+## remove default 000-default vhosts
+apache_remove_default_vhost: false
+
+# minimal tokens
+apache_server_tokens_prod: true
+
+# turn off server signature
+apache_server_signature_off: true
+
+
+
